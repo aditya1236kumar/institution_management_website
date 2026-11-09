@@ -100,3 +100,4 @@ const timetableSlotSchema = new mongoose.Schema(
 );
 
 export default mongoose.model('TimetableSlot', timetableSlotSchema);
+

@@ -340,3 +340,4 @@ export const AdminTeachers = () => {
     </div>
   );
 };
+

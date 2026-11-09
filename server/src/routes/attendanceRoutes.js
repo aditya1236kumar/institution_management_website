@@ -13,3 +13,4 @@ router.get('/batch/:batchId', protect, authorize('teacher', 'admin'), getBatchAt
 router.get('/student/my-attendance', protect, authorize('student'), getStudentAttendance);
 
 export default router;
+

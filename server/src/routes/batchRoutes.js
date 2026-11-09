@@ -15,3 +15,4 @@ router.put('/:id', protect, authorize('admin'), updateBatch);
 router.delete('/:id', protect, authorize('admin'), deleteBatch);
 
 export default router;
+

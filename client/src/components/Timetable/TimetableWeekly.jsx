@@ -132,3 +132,4 @@ export const TimetableWeekly = ({ slots, onSelectSlot }) => {
     </div>
   );
 };
+

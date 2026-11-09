@@ -56,3 +56,4 @@ const batchSchema = new mongoose.Schema(
 );
 
 export default mongoose.model('Batch', batchSchema);
+

@@ -123,3 +123,4 @@ export const TimetableYearly = ({ slots, onSelectMonth }) => {
     </div>
   );
 };
+

@@ -42,3 +42,4 @@ const announcementSchema = new mongoose.Schema(
 );
 
 export default mongoose.model('Announcement', announcementSchema);
+

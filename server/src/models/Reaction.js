@@ -37,3 +37,4 @@ const reactionSchema = new mongoose.Schema(
 );
 
 export default mongoose.model('Reaction', reactionSchema);
+

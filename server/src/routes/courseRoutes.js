@@ -17,3 +17,4 @@ router.put('/:id', protect, authorize('admin'), updateCourse);
 router.delete('/:id', protect, authorize('admin'), deleteCourse);
 
 export default router;
+

@@ -8,3 +8,4 @@ router.get('/', getSettings); // Public so frontend loads branding/theme immedia
 router.put('/', protect, authorize('admin'), updateSettings);
 
 export default router;
+

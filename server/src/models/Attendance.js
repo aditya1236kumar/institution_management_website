@@ -56,3 +56,4 @@ const attendanceSchema = new mongoose.Schema(
 attendanceSchema.index({ batch: 1, date: 1 }, { unique: true });
 
 export default mongoose.model('Attendance', attendanceSchema);
+

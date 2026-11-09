@@ -13,3 +13,4 @@ router.post('/slot/:slotId', protect, createReaction);
 router.post('/:reactionId/reply', protect, authorize('teacher', 'admin'), replyToReaction);
 
 export default router;
+

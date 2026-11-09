@@ -30,3 +30,4 @@ router.delete('/teachers/:id', protect, authorize('admin'), deleteTeacher);
 router.get('/teacher/my-students', protect, authorize('teacher'), getTeacherStudents);
 
 export default router;
+

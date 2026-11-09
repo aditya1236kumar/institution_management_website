@@ -48,3 +48,4 @@ const materialSchema = new mongoose.Schema(
 );
 
 export default mongoose.model('Material', materialSchema);
+

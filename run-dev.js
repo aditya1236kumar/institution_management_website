@@ -9,18 +9,20 @@ console.log('==================================================');
 console.log('🚀 Starting Kumar Coaching Classes Full-Stack App...');
 console.log('==================================================');
 
+const nodePath = `/tmp/node/bin:/home/aditya-kumar/.local/node/bin:${process.env.PATH}`;
+
 const serverProc = spawn('npm', ['start'], {
   cwd: path.join(__dirname, 'server'),
   stdio: 'inherit',
   shell: true,
-  env: { ...process.env, PATH: `/tmp/node/bin:${process.env.PATH}` },
+  env: { ...process.env, PATH: nodePath },
 });
 
 const clientProc = spawn('npm', ['run', 'dev', '--', '--host', '0.0.0.0', '--port', '3000'], {
   cwd: path.join(__dirname, 'client'),
   stdio: 'inherit',
   shell: true,
-  env: { ...process.env, PATH: `/tmp/node/bin:${process.env.PATH}` },
+  env: { ...process.env, PATH: nodePath },
 });
 
 const cleanup = () => {
@@ -32,3 +34,4 @@ const cleanup = () => {
 
 process.on('SIGINT', cleanup);
 process.on('SIGTERM', cleanup);
+

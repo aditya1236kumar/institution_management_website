@@ -254,3 +254,4 @@ export const Courses = () => {
     </div>
   );
 };
+

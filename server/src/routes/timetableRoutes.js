@@ -23,3 +23,4 @@ router.post('/:id/react', protect, authorize('teacher', 'admin'), reactToSlot);
 router.post('/:id/resolve-reaction', protect, authorize('admin'), resolveTeacherReaction);
 
 export default router;
+

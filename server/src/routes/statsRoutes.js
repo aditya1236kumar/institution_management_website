@@ -7,3 +7,4 @@ const router = express.Router();
 router.get('/admin-overview', protect, authorize('admin'), getAdminOverview);
 
 export default router;
+

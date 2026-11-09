@@ -177,3 +177,4 @@ export const deleteCourse = async (req, res, next) => {
     next(err);
   }
 };
+

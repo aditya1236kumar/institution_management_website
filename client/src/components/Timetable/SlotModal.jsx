@@ -476,3 +476,4 @@ export const SlotModal = ({ isOpen, onClose, slot, onSlotUpdated }) => {
     </div>
   );
 };
+

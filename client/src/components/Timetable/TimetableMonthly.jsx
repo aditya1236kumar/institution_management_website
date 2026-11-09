@@ -194,3 +194,4 @@ export const TimetableMonthly = ({ slots, onSelectSlot }) => {
     </div>
   );
 };
+

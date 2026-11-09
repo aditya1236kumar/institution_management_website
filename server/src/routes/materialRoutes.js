@@ -13,3 +13,4 @@ router.post('/', protect, authorize('teacher', 'admin'), createMaterial);
 router.delete('/:id', protect, authorize('teacher', 'admin'), deleteMaterial);
 
 export default router;
+

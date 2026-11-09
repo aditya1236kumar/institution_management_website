@@ -127,8 +127,8 @@ export const StudentAttendance = () => {
                       item.status === 'present'
                         ? 'success'
                         : item.status === 'late'
-                        ? 'warning'
-                        : 'danger'
+                          ? 'warning'
+                          : 'danger'
                     }
                   >
                     {item.status.toUpperCase()}
@@ -142,3 +142,4 @@ export const StudentAttendance = () => {
     </div>
   );
 };
+
