@@ -322,7 +322,7 @@ export const seedData = async () => {
     },
   ];
 
-  const students = await User.insertMany(studentsData);
+  const students = await User.create(studentsData);
   console.log('[Seed] Created 5 Students.');
 
   // Populate students into Batches
