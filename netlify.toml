@@ -1,0 +1,10 @@
+[build]
+  base = "client"
+  command = "npm install --include=dev && npm run build"
+  publish = "dist"
+
+# Single-page app fallback so client-side routes (e.g. /login, /admin) load on refresh
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
